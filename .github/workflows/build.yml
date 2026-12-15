@@ -1,0 +1,50 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - reading-list.yaml
+      - build.py
+      - README.md
+      - .github/workflows/build.yml
+  pull_request:
+    paths:
+      - reading-list.yaml
+      - build.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - run: pip install pyyaml
+
+      - name: Valida a lista e gera o README
+        run: python build.py
+
+      - name: Commita o README se mudou
+        if: github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README já está em dia."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Regenera o README a partir de reading-list.yaml"
+          git push
