@@ -1,0 +1,1 @@
+Processe todos os PDFs em `to-organize/` seguindo as convenções do CLAUDE.md. Leia as páginas 1-2 de cada arquivo, renomeie, mova para a raiz do repositório e adicione ao `INDEX.md`. Diga o que foi organizado.
