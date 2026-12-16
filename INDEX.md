@@ -36,3 +36,19 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
   - Livro (O'Reilly): inferência causal aplicada à indústria de tech em Python — resultados potenciais, grafos causais, propensity score, diff-in-diff, controle sintético e efeitos heterogêneos (CATE) para personalização
 - [2026-elfattah-causal-inference-bayesian-networks.pdf](2026-elfattah-causal-inference-bayesian-networks.pdf)
   - Livro (Packt, Early Access, com Reza Bagheri): inferência causal com redes bayesianas em R e Python — probabilidade e Bayes, redes bayesianas e modelos causais estruturais (SCMs); versão parcial, só os capítulos 1-4
+
+## Estatística
+
+- [2026-bruce-ai-assisted-statistics-data-scientists.pdf](2026-bruce-ai-assisted-statistics-data-scientists.pdf)
+  - Livro (O'Reilly, 3ª ed., com Andrew Bruce e Peter Gedeck): estatística essencial para cientista de dados, de análise exploratória e experimentos a regressão, classificação e ML, agora com uso de IA e agentes na análise; código em R e Python
+
+## Produto e Organização de Engenharia
+
+- [2011-ries-lean-startup.pdf](2011-ries-lean-startup.pdf)
+  - The Lean Startup: ciclo construir-medir-aprender, MVP, contabilidade de inovação e a decisão de pivotar ou perseverar para criar produtos sob incerteza
+- [2021-khononov-learning-domain-driven-design.pdf](2021-khononov-learning-domain-driven-design.pdf)
+  - Livro (O'Reilly): DDD na prática — subdomínios, linguagem ubíqua e bounded contexts para alinhar o design do software ao negócio, padrões de lógica de negócio (até event sourcing) e uso em projetos reais
+- [2025-hoskins-product-minded-engineer.pdf](2025-hoskins-product-minded-engineer.pdf)
+  - Livro (O'Reilly): como engenheiros podem pensar como PMs — personas e cenários, guiar o usuário pelo produto, acompanhar o uso real, simulação e arquitetura orientada a produto
+- [2025-osmani-beyond-vibe-coding.pdf](2025-osmani-beyond-vibe-coding.pdf)
+  - Livro (O'Reilly): programar com IA além do "vibe coding" — onde ele funciona bem, fluxos práticos com assistentes e agentes, e segurança, confiabilidade e ética do código gerado
