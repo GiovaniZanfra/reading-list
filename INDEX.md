@@ -44,6 +44,8 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
 
 ## Produto e Organização de Engenharia
 
+Livros que a ABI apresentou no summit como referência para organizar a empresa.
+
 - [2011-ries-lean-startup.pdf](2011-ries-lean-startup.pdf)
   - The Lean Startup: ciclo construir-medir-aprender, MVP, contabilidade de inovação e a decisão de pivotar ou perseverar para criar produtos sob incerteza
 - [2021-khononov-learning-domain-driven-design.pdf](2021-khononov-learning-domain-driven-design.pdf)
