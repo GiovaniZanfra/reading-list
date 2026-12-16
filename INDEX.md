@@ -32,3 +32,7 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
 
 - [2019-kunzel-metalearners-heterogeneous-treatment-effects.pdf](2019-kunzel-metalearners-heterogeneous-treatment-effects.pdf)
   - Meta-learners (S-, T- e X-learner) para estimar o efeito de tratamento heterogêneo (CATE) com qualquer regressor; o X-learner se adapta à estrutura do efeito (PNAS 2019)
+- [2023-facure-causal-inference-python.pdf](2023-facure-causal-inference-python.pdf)
+  - Livro (O'Reilly): inferência causal aplicada à indústria de tech em Python — resultados potenciais, grafos causais, propensity score, diff-in-diff, controle sintético e efeitos heterogêneos (CATE) para personalização
+- [2026-elfattah-causal-inference-bayesian-networks.pdf](2026-elfattah-causal-inference-bayesian-networks.pdf)
+  - Livro (Packt, Early Access, com Reza Bagheri): inferência causal com redes bayesianas em R e Python — probabilidade e Bayes, redes bayesianas e modelos causais estruturais (SCMs); versão parcial, só os capítulos 1-4
