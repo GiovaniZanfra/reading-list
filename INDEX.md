@@ -54,3 +54,19 @@ Livros que a ABI apresentou no summit como referência para organizar a empresa.
   - Livro (O'Reilly): como engenheiros podem pensar como PMs — personas e cenários, guiar o usuário pelo produto, acompanhar o uso real, simulação e arquitetura orientada a produto
 - [2025-osmani-beyond-vibe-coding.pdf](2025-osmani-beyond-vibe-coding.pdf)
   - Livro (O'Reilly): programar com IA além do "vibe coding" — onde ele funciona bem, fluxos práticos com assistentes e agentes, e segurança, confiabilidade e ética do código gerado
+
+## Engenharia de IA
+
+- [2024-huyen-ai-engineering.pdf](2024-huyen-ai-engineering.pdf)
+  - AI Engineering (O'Reilly): como construir aplicações sobre modelos de fundação — avaliação, prompt engineering, RAG e agentes, fine-tuning, engenharia de dados, otimização de inferência e arquitetura com feedback de usuários
+- [2026-ghashami-ai-engineering-interviews.pdf](2026-ghashami-ai-engineering-interviews.pdf)
+  - Livro (O'Reilly, com Ali Torkamani): mais de 350 perguntas e respostas de entrevista de engenharia de IA, explicando os fundamentos de ML e LLMs por trás de cada uma
+
+## Engenharia de Software
+
+- [2020-anaya-clean-code-python.pdf](2020-anaya-clean-code-python.pdf)
+  - Clean Code in Python (Packt, 2ª ed.): código pythônico, SOLID, decorators, descriptors, geradores e async, testes unitários, refatoração e design patterns
+- [2023-beck-tidy-first.pdf](2023-beck-tidy-first.pdf)
+  - Tidy First?: pequenas arrumações no código antes de mudar comportamento, quando fazê-las (antes, depois ou nunca) e a teoria econômica por trás — acoplamento, coesão e opcionalidade
+- [2024-taulli-ai-assisted-programming.pdf](2024-taulli-ai-assisted-programming.pdf)
+  - Livro (O'Reilly): programação assistida por IA — prompt engineering, GitHub Copilot, ChatGPT e outras ferramentas, aplicadas a planejamento, requisitos, código, debug, testes e deploy
