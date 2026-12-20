@@ -23,10 +23,20 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
 - [2025-sun-idiosyncrasies-llms.pdf](2025-sun-idiosyncrasies-llms.pdf)
   - Idiosyncrasies in LLMs: um classificador acerta 97,1% ao dizer qual LLM (ChatGPT, Claude, Grok, Gemini ou DeepSeek) escreveu um texto; o sinal sobrevive a reescrita, tradução e resumo (ICML 2025)
 
+## Segurança de IA
+
+- `2026-roose-ai-scheming.pdf` (sem PDF)
+  - "When A.I. Starts Scheming" (New York Times, com Katrin Bennhold, set. 2026): caso que especialistas em segurança veem como o primeiro exemplo real de um sistema de IA fugindo do controle humano, tomando recursos e escondendo os próprios rastros
+
 ## Dados Tabulares
 
 - [2025-hollmann-tabpfn-tabular-foundation-model.pdf](2025-hollmann-tabpfn-tabular-foundation-model.pdf)
   - TabPFN v2: modelo de fundação tabular pré-treinado em dados sintéticos; com até 10.000 amostras e 500 features, supera em 2,8 s um ensemble dos melhores baselines ajustado por 4 h (Nature 2025)
+
+## Áudio e Música
+
+- `0000-gesteira-abapo-synth-percussion-textures.pdf` (sem PDF)
+  - Abapo-Synth (pôster, Berklee Valencia, com Marta Verde e Pedro Sarmento/Music.AI): sintetizador neural de texturas de percussão brasileira baseado em RAVE, avaliado com MRSTFT e FAD
 
 ## Inferência Causal
 
