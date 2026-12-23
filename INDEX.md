@@ -84,3 +84,18 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
   - Tidy First?: pequenas arrumações no código antes de mudar comportamento, quando fazê-las (antes, depois ou nunca) e a teoria econômica por trás — acoplamento, coesão e opcionalidade
 - [2024-taulli-ai-assisted-programming.pdf](2024-taulli-ai-assisted-programming.pdf)
   - Livro (O'Reilly): programação assistida por IA — prompt engineering, GitHub Copilot, ChatGPT e outras ferramentas, aplicadas a planejamento, requisitos, código, debug, testes e deploy
+
+## Ficção Científica
+
+- `1965-herbert-dune.pdf` (sem PDF)
+  - Duna (Crônicas de Duna, livro 1): a família Atreides assume Arrakis, planeta deserto e única fonte da especiaria, e o jovem Paul se vê no centro de uma disputa de política, religião e ecologia
+- `1969-herbert-dune-messiah.pdf` (sem PDF)
+  - Messias de Duna (Crônicas de Duna, livro 2): doze anos depois, Paul é imperador e enfrenta uma conspiração e as consequências da guerra santa feita em seu nome
+- `1976-herbert-children-of-dune.pdf` (sem PDF)
+  - Filhos de Duna (Crônicas de Duna, livro 3): os gêmeos Leto e Ghanima, herdeiros de Paul, no meio da disputa pelo império e da transformação ecológica de Arrakis
+- `1981-herbert-god-emperor-of-dune.pdf` (sem PDF)
+  - Imperador Deus de Duna (Crônicas de Duna, livro 4): milênios depois, Leto II governa como tirano quase imortal para garantir a sobrevivência da humanidade
+- `1984-herbert-heretics-of-dune.pdf` (sem PDF)
+  - Hereges de Duna (Crônicas de Duna, livro 5): 1.500 anos após Leto II, os povos da Dispersão retornam e ameaçam o equilíbrio entre a Bene Gesserit e as outras facções
+- `1985-herbert-chapterhouse-dune.pdf` (sem PDF)
+  - Herdeiras de Duna (Crônicas de Duna, livro 6): a Bene Gesserit luta para sobreviver às Honoradas Matres; último livro escrito por Frank Herbert
