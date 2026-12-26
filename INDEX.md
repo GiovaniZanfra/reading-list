@@ -54,7 +54,7 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
 
 ## Matemática
 
-- `2002-lockhart-mathematicians-lament.pdf` (sem PDF)
+- [2002-lockhart-mathematicians-lament.pdf](2002-lockhart-mathematicians-lament.pdf)
   - A Mathematician's Lament: ensaio (livro em 2009) que defende a matemática como arte, no nível da música e da pintura, e critica a escola por reduzi-la a fórmulas e procedimentos decorados
 
 ## Produto e Organização de Engenharia
