@@ -57,6 +57,11 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
 - [2026-bruce-ai-assisted-statistics-data-scientists.pdf](2026-bruce-ai-assisted-statistics-data-scientists.pdf)
   - Livro (O'Reilly, 3ª ed., com Andrew Bruce e Peter Gedeck): estatística essencial para cientista de dados, de análise exploratória e experimentos a regressão, classificação e ML, agora com uso de IA e agentes na análise; código em R e Python
 
+## Matemática
+
+- [2002-lockhart-mathematicians-lament.pdf](2002-lockhart-mathematicians-lament.pdf)
+  - A Mathematician's Lament: ensaio (livro em 2009) que defende a matemática como arte, no nível da música e da pintura, e critica a escola por reduzi-la a fórmulas e procedimentos decorados
+
 ## Produto e Organização de Engenharia
 
 - [2008-cagan-inspired.pdf](2008-cagan-inspired.pdf)
