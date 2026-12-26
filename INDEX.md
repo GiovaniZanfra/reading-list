@@ -23,6 +23,11 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
 - [2025-sun-idiosyncrasies-llms.pdf](2025-sun-idiosyncrasies-llms.pdf)
   - Idiosyncrasies in LLMs: um classificador acerta 97,1% ao dizer qual LLM (ChatGPT, Claude, Grok, Gemini ou DeepSeek) escreveu um texto; o sinal sobrevive a reescrita, tradução e resumo (ICML 2025)
 
+## Agentes de IA
+
+- [2026-zhao-autopilot-visual-agent-harness.pdf](2026-zhao-autopilot-visual-agent-harness.pdf)
+  - AutoPILOT: harness visual para jogos em tempo real em que cada chamada ao modelo pode enviar uma ação, iniciar um macro ou escrever um controlador em Python que segue jogando sozinho; 68,6% de sucesso contra 38,3% do VISTA no AFK-Bench, benchmark de 120 jogos de navegador criado pelos autores (arXiv 2611.28202)
+
 ## Segurança de IA
 
 - `2026-roose-ai-scheming.pdf` (sem PDF)
