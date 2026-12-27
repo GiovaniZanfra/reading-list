@@ -107,6 +107,33 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
 - [2026-khattar-verifiable-circuit-compilation.pdf](2026-khattar-verifiable-circuit-compilation.pdf)
   - Paper da própria competição: define os circuitos kickmix (lógica reversível, fases e descomputação por medição), por que dá para testá-los em CPU clássica e os três benchmarks, com implementações de referência (ler primeiro)
 
+## Competição Kaggle: Santa 2026
+
+- `1975-sethi-complete-register-allocation.pdf` (sem PDF)
+  - Complete Register Allocation Problems: mostra, com jogos em grafos, que várias versões da alocação de registradores em programas sem desvios são NP-completas (tema: registradores) ([link](https://epubs.siam.org/doi/10.1137/0204020))
+- `1980-pippenger-evaluation-powers-monomials.pdf` (sem PDF)
+  - On the Evaluation of Powers and Monomials: fórmula assintótica para o mínimo de multiplicações que calcula um conjunto de monômios (tema: teoria) ([link](https://core.ac.uk/download/70974097.pdf))
+- `1981-downey-computing-sequences-addition-chains.pdf` (sem PDF)
+  - Computing Sequences with Addition Chains (com Leong e Sethi): prova que achar o mínimo de somas para gerar vários números-alvo a partir do 1 é NP-completo (tema: teoria) ([link](https://epubs.siam.org/doi/10.1137/0210047))
+- `2007-voronenko-multiple-constant-multiplication.pdf` (sem PDF)
+  - Multiplierless Multiple Constant Multiplication (com Püschel): algoritmo Hcub, que gera várias constantes só com somas e deslocamentos e escolhe os intermediários pelo benefício somado para todos os alvos (ler em segundo) ([link](https://spiral.ece.cmu.edu/mcm/papers.html))
+- `2010-pisinger-large-neighborhood-search.pdf` (sem PDF)
+  - Large Neighborhood Search (com Røpke): panorama da busca que destrói e reconstrói parte da solução, incluindo a versão adaptativa (ALNS) (ler em terceiro) ([link](https://backend.orbit.dtu.dk/ws/portalfiles/portal/5293785/Pisinger.pdf))
+- [2012-schkufza-stochastic-superoptimization.pdf](2012-schkufza-stochastic-superoptimization.pdf)
+  - Superotimização estocástica: usa MCMC para buscar programas curtos sem laços, com correção e desempenho juntos na função de custo (tema: reduzir programas)
+- `2013-boyar-logic-minimization-cryptology.pdf` (sem PDF)
+  - Logic Minimization Techniques (com Matthews e Peralta): reduz portas de circuitos em duas etapas, a não linear e a linear; na linear, NP-difícil, explora o cancelamento de termos, com teste na S-box do AES (tema: reduzir programas) ([link](https://csrc.nist.gov/pubs/journal/2013/04/logic-minimization-techniques-with-applications-to/final))
+- [2019-jain-checkmate-tensor-rematerialization.pdf](2019-jain-checkmate-tensor-rematerialization.pdf)
+  - Checkmate: decide por MILP quais valores descartar e recomputar para caber na memória ao treinar redes neurais; permite entradas até 5,1× maiores (tema: registradores)
+- `2020-xiang-optimizing-linear-layers.pdf` (sem PDF)
+  - Optimizing Implementations of Linear Layers: heurística que reduz o número de XORs de matrizes binárias usadas em criptografia simétrica, na métrica s-XOR (tema: reduzir programas) ([link](https://eprint.iacr.org/2020/903))
+- [2022-kauers-flip-graphs-matrix-multiplication.pdf](2022-kauers-flip-graphs-matrix-multiplication.pdf)
+  - Flip graph original: acha esquemas de multiplicação de matrizes por passeio aleatório num grafo em que cada "flip" troca um esquema por outro do mesmo tamanho e cada redução tira uma multiplicação (ler antes do Adaptive Flip Graph)
+- [2023-arai-adaptive-flip-graph.pdf](2023-arai-adaptive-flip-graph.pdf)
+  - Adaptive Flip Graph: acrescenta a "plus transition", que piora a solução de propósito para escapar de platôs, e restringe a busca aos poucos; baixa 4×5 por 5×5 de 76 para 73 multiplicações, em característica 2 (ler primeiro)
+- [2025-perminov-parallel-additive-complexity-reduction.pdf](2025-perminov-parallel-additive-complexity-reduction.pdf)
+  - Busca aleatória paralela de subexpressões comuns para reduzir somas na multiplicação rápida de matrizes, com pontuação heurística rápida no lugar da avaliação exata; supera o Greedy-Potential em 102 de 149 esquemas (tema: reduzir programas)
+
 ## Produto e Organização de Engenharia
 
 - [2008-cagan-inspired.pdf](2008-cagan-inspired.pdf)
