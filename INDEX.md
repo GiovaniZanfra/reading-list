@@ -23,6 +23,15 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
 - [2025-sun-idiosyncrasies-llms.pdf](2025-sun-idiosyncrasies-llms.pdf)
   - Idiosyncrasies in LLMs: um classificador acerta 97,1% ao dizer qual LLM (ChatGPT, Claude, Grok, Gemini ou DeepSeek) escreveu um texto; o sinal sobrevive a reescrita, tradução e resumo (ICML 2025)
 
+## Competição Kaggle: Name That LLM
+
+- [2023-li-sniffer-origin-tracing-llms.pdf](2023-li-sniffer-origin-tracing-llms.pdf)
+  - Sniffer: rastreia de qual LLM veio um texto contrastando a probabilidade que vários modelos abertos dão a ele, com um classificador linear em cima; base conceitual para usar GLM-5.3 e Kimi-K3 como leitores (ler só pela ideia)
+- [2026-ko-atlas-model-authorship-attribution.pdf](2026-ko-atlas-model-authorship-attribution.pdf)
+  - ATLAS: treina um LoRA + prefixo por família de LLM e atribui o texto àquela sob a qual ele é mais provável, limitando o peso de cada token (clipping); 74,27% quando domínio e versão do modelo mudam, 9 pontos acima do melhor baseline (ler primeiro: seção 3.2, apêndice B.1 e ablação do clipping)
+- `2026-rajhans-name-that-llm-writeup.pdf` (sem PDF)
+  - [Write-up no fórum do Kaggle](https://www.kaggle.com/competitions/name-that-llm/discussion/767293): pipeline completo para atribuir parágrafos a 18 modelos — leitores LoRA, stacking, verossimilhança com GLM-5.3 e Kimi-K3 e fusões ATLAS por família (+0,012 de CV, +0,007 no LB) —, com pesos, ablações e o que não funcionou; 0,732 no LB público
+
 ## Agentes de IA
 
 - [2026-zhao-autopilot-visual-agent-harness.pdf](2026-zhao-autopilot-visual-agent-harness.pdf)
@@ -61,6 +70,31 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
 
 - [2002-lockhart-mathematicians-lament.pdf](2002-lockhart-mathematicians-lament.pdf)
   - A Mathematician's Lament: ensaio (livro em 2009) que defende a matemática como arte, no nível da música e da pintura, e critica a escola por reduzi-la a fórmulas e procedimentos decorados
+
+## Competição Kaggle: Circuitos Quânticos
+
+- `2000-nielsen-quantum-computation-information.pdf` (sem PDF)
+  - Quantum Computation and Quantum Information (livro, com Isaac Chuang): referência clássica da área; para a competição bastam os capítulos 1, 2 e 4 (base quântica)
+- `2003-blahut-algebraic-codes-data-transmission.pdf` (sem PDF)
+  - Algebraic Codes for Data Transmission (livro): códigos algébricos corretores de erros — Reed-Solomon, Berlekamp-Massey e decodificação por Euclides (tarefa dqi)
+- [2010-brent-modern-computer-arithmetic.pdf](2010-brent-modern-computer-arithmetic.pdf)
+  - Modern Computer Arithmetic (livro, com Paul Zimmermann, v0.5.1): algoritmos de aritmética de precisão arbitrária — inteiros, modular/FFT, ponto flutuante e método de Newton, incluindo raiz quadrada inversa nas seções 3.5.1 e 4.2.3 (tarefa invsqrt)
+- [2017-gidney-halving-cost-quantum-addition.pdf](2017-gidney-halving-cost-quantum-addition.pdf)
+  - Reduz o somador de n bits de 8n para 4n portas T com o AND lógico temporário, que é apagado por medição sem gastar portas T; truque usado nas três tarefas (ler em segundo)
+- [2018-haner-quantum-circuits-arithmetic.pdf](2018-haner-quantum-circuits-arithmetic.pdf)
+  - Circuitos reversíveis para funções numéricas (gaussiana, tanh, seno/cosseno, exponencial, arco-seno) por polinômios por partes, e raiz quadrada inversa com o truque do Quake III mais Newton (tarefa invsqrt, ler primeiro)
+- [2018-low-trading-t-gates-dirty-qubits.pdf](2018-low-trading-t-gates-dirty-qubits.pdf)
+  - Carrega tabelas de dados clássicos (SelectSwap) trocando portas T por qubits "sujos", ociosos em outra parte do algoritmo; aplica isso à preparação de estados e à síntese de unitárias (tarefa dfthcsos, ler primeiro)
+- [2020-lee-tensor-hypercontraction-chemistry.pdf](2020-lee-tensor-hypercontraction-chemistry.pdf)
+  - Simulação de química com hipercontração de tensores (THC): fatora o Hamiltoniano para fazer o block encoding com Õ(N) Toffolis; estima o FeMoCo em 4 milhões de qubits físicos e menos de 4 dias (tarefa dfthcsos)
+- [2023-rubin-stopping-power-inertial-fusion.pdf](2023-rubin-stopping-power-inertial-fusion.pdf)
+  - Protocolo quântico tolerante a falhas para calcular o poder de freamento de materiais em fusão inercial, com estimativa de qubits lógicos e Toffolis (origem da tarefa invsqrt)
+- [2025-khattar-verifiable-quantum-advantage-dqi.pdf](2025-khattar-verifiable-quantum-advantage-dqi.pdf)
+  - Circuitos otimizados de DQI para o problema OPI: decodifica Reed-Solomon com um algoritmo de Euclides estendido reversível em 2nb qubits; instâncias classicamente intratáveis com 5,72 milhões de Toffolis e 1.885 qubits lógicos (tarefa dqi, ler primeiro)
+- [2026-gu-quantum-circuits-llms.pdf](2026-gu-quantum-circuits-llms.pdf)
+  - Busca evolutiva em que LLMs propõem circuitos quânticos e um avaliador independente os verifica e pontua; reduz Toffolis e qubits em sete de oito tarefas, entre elas o decodificador Reed-Solomon do DQI (tarefa dqi)
+- [2026-khattar-verifiable-circuit-compilation.pdf](2026-khattar-verifiable-circuit-compilation.pdf)
+  - Paper da própria competição: define os circuitos kickmix (lógica reversível, fases e descomputação por medição), por que dá para testá-los em CPU clássica e os três benchmarks, com implementações de referência (ler primeiro)
 
 ## Produto e Organização de Engenharia
 
