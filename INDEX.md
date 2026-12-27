@@ -37,6 +37,17 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
 - [2026-zhao-autopilot-visual-agent-harness.pdf](2026-zhao-autopilot-visual-agent-harness.pdf)
   - AutoPILOT: harness visual para jogos em tempo real em que cada chamada ao modelo pode enviar uma ação, iniciar um macro ou escrever um controlador em Python que segue jogando sozinho; 68,6% de sucesso contra 38,3% do VISTA no AFK-Bench, benchmark de 120 jogos de navegador criado pelos autores (arXiv 2611.28202)
 
+## Competição Kaggle: Physical-Engineering's Last Exam (PLE)
+
+- [2026-han-ple-physical-engineering-last-exam.pdf](2026-han-ple-physical-engineering-last-exam.pdf)
+  - PLE, o paper do benchmark: 85 tarefas longas de engenharia elétrica, civil, estrutural e mecânica com entregáveis reais; o melhor agente faz 50,6% e, nas tarefas co-authored, cumpre 91% das restrições, mas só 41,3% dos itens passam em todas as críticas (ler primeiro: seções 3.2 e 5.3)
+- [2026-lin-agentic-harness-engineering.pdf](2026-lin-agentic-harness-engineering.pdf)
+  - AHE: evolui sozinho o harness de um agente de código, prevendo o efeito de cada mudança e conferindo na rodada seguinte; sobe o Terminal-Bench 2 de 69,7% para 77,0%, com ganho vindo de ferramentas, middleware e memória, não do prompt de sistema (ler em quarto)
+- [2026-luo-verification-closed-loop-structural-design.pdf](2026-luo-verification-closed-loop-structural-design.pdf)
+  - Projeto estrutural com agentes LLM em loop fechado: um verificador externo por elementos finitos devolve as violações da norma para reparo; a conformidade sobe de 56,8% para 98,6% em 44 casos (ler em segundo)
+- [2026-yang-context-has-a-price.pdf](2026-yang-context-has-a-price.pdf)
+  - Context Has a Price: com cache a 1/10 do preço, mascarar saídas antigas encarece as rodadas em 38% a 116%, mesmo com prompts menores; propõe o KFET-1, que dobra cada saída logo após um turno, no fim do contexto, e reduz o custo mesmo com cache (ler em terceiro)
+
 ## Segurança de IA
 
 - `2026-roose-ai-scheming.pdf` (sem PDF)
