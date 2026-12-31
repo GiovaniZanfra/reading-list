@@ -187,6 +187,8 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
   - Arnaldo Vieira Moura — Especificações em Z: uma introdução (Editora da Unicamp): introdução à notação Z, usada para especificar software formalmente
 - `2002-fruett-piezojunction-effect.pdf` (sem PDF)
   - Fabiano Fruett (com Gerard Meijer) — The Piezojunction Effect in Silicon (Springer): como a tensão mecânica altera transistores bipolares, tira a precisão de sensores de temperatura e referências de bandgap, e pode ser usada em sensores ([link](https://link.springer.com/book/10.1007/b101922))
+- `2006-buainain-agricultura-familiar-agroecologia.pdf` (sem PDF)
+  - Antônio Márcio Buainain (com participação de Hildo Meirelles de Souza Filho) — Agricultura Familiar, Agroecologia e Desenvolvimento Sustentável: questões para debate (IICA): volume 5 da série Desenvolvimento Rural Sustentável, 136 páginas ([link](https://core.ac.uk/download/401611231.pdf))
 - `2007-pedrycz-fuzzy-systems-engineering.pdf` (sem PDF)
   - Fernando Gomide (com Witold Pedrycz) — Fuzzy Systems Engineering (Wiley-IEEE): fundamentos, metodologias de projeto e algoritmos de sistemas fuzzy, com foco em computação centrada no humano ([link](https://www.fee.unicamp.br/livros/fuzzy-systems-engineering/))
 - `2011-romano-unsupervised-signal-processing.pdf` (sem PDF)
@@ -217,6 +219,8 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
   - José Cláudio Geromel (com Rubens Korogui) — Controle Linear de Sistemas Dinâmicos (Blucher, 2ª ed.): síntese de sistemas de controle, com cerca de 70 exemplos resolvidos; continuação do Análise Linear ([link](https://www.fee.unicamp.br/livros/controle-linear-de-sistemas-dinamicos/))
 - `2020-vedovato-van-gogh-esquecido.pdf` (sem PDF)
   - Luís Renato Vedovato — O Van Gogh Esquecido: romance (e-book) sobre a busca de uma obra perdida de Van Gogh, do Brasil à França ([link](https://www.minhasaojose.com.br/luis-renato-vedovato-ele-deixou-sao-jose-ha-30-anos-e-se-tornou-advogado-e-professor))
+- `2021-oliveira-estudo-sobre-barragens.pdf` (sem PDF)
+  - Yuzo Iano (com Gabriel Gomes de Oliveira) — Estudo sobre Barragens (Novas Edições Acadêmicas): as barragens planejadas em Pedreira e Amparo (SP) para ampliar a oferta de água na região de Campinas, com pontos positivos, negativos e impactos ambientais ([link](https://www.amazon.com.br/Estudo-sobre-barragens-Gabriel-Oliveira/dp/620346564X))
 - `2023-geromel-differential-linear-matrix-inequalities.pdf` (sem PDF)
   - José Cláudio Geromel — Differential Linear Matrix Inequalities (Springer): filtragem e controle de sistemas com dados amostrados usando desigualdades matriciais lineares diferenciais (DLMIs) ([link](https://doi.org/10.1007/978-3-031-29754-0))
 - `2024-deckmann-qualidade-energia-eletrica.pdf` (sem PDF)
