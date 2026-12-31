@@ -167,6 +167,63 @@ Papers e livros organizados por tema. Convenção de nomes: `AAAA-autor-tema-cur
 - `2024-taulli-ai-assisted-programming.pdf` (sem PDF)
   - Livro (O'Reilly): programação assistida por IA — prompt engineering, GitHub Copilot, ChatGPT e outras ferramentas, aplicadas a planejamento, requisitos, código, debug, testes e deploy
 
+## Livros de Professores da Unicamp
+
+- `1986-magalhaes-computacao-grafica.pdf` (sem PDF)
+  - Léo Pini Magalhães — Computação Gráfica: Interfaces em Sistemas de Computação Gráfica (Papirus): introdução à computação gráfica e às interfaces dos sistemas gráficos
+- `1987-geromel-decentralized-control-systems.pdf` (sem PDF)
+  - José Cláudio Geromel — Methods and Techniques for Decentralized Control Systems (CLUP, Milão): controle ótimo com restrições de estrutura, em especial o controle descentralizado, em tempo contínuo e discreto ([link](https://www.fee.unicamp.br/livros/methods-and-techniques-for-decentralized-control-systems-analysis-and-design/))
+- `1989-bottura-veiculos-eletricos.pdf` (sem PDF)
+  - Gilmar Barreto (com Celso Bottura) — Veículos Elétricos (Unicamp): veículos a bateria, do acionamento e controle à avaliação de desempenho por computador, com o projeto de um protótipo real ([link](https://www.fee.unicamp.br/livros/veiculos-eletricos/))
+- `1992-castro-circuitos-corrente-alternada.pdf` (sem PDF)
+  - Carlos Alberto de Castro Jr. (com Márcia Tanaka) — Circuitos de Corrente Alternada (Unicamp): texto de graduação com as noções básicas de circuitos CA, para elétrica e outras engenharias ([link](https://www.fee.unicamp.br/livros/circuitos-de-corrente-alternada/))
+- `1997-colaneri-control-theory-design.pdf` (sem PDF)
+  - José Cláudio Geromel (com Patrizio Colaneri e Arturo Locatelli) — Control Theory and Design (Academic Press): controle robusto pelas normas H2 e H∞, unindo os domínios do tempo e da frequência ([link](https://www.fee.unicamp.br/livros/control-theory-and-design-an-rh2-rhoo-viewpoint/))
+- `1998-pedrycz-introduction-fuzzy-sets.pdf` (sem PDF)
+  - Fernando Gomide (com Witold Pedrycz) — An Introduction to Fuzzy Sets (MIT Press): o que são conjuntos fuzzy, por que funcionam e como projetar sistemas com eles; pede só cálculo e álgebra linear básicos ([link](https://www.fee.unicamp.br/livros/an-introduction-to-fuzzy-sets-analysis-and-design/))
+- `1999-daltrini-sistemas-computacao-digital.pdf` (sem PDF)
+  - Léo Pini Magalhães (com Beatriz Daltrini e Mario Jino) — Introdução a Sistemas de Computação Digital (Makron): texto introdutório, com o mesmo nome da disciplina EA869 da FEEC ([link](https://www.fee.unicamp.br/livros/introducao-a-sistemas-de-computacao-digital/))
+- `2001-moura-especificacoes-em-z.pdf` (sem PDF)
+  - Arnaldo Vieira Moura — Especificações em Z: uma introdução (Editora da Unicamp): introdução à notação Z, usada para especificar software formalmente
+- `2002-fruett-piezojunction-effect.pdf` (sem PDF)
+  - Fabiano Fruett (com Gerard Meijer) — The Piezojunction Effect in Silicon (Springer): como a tensão mecânica altera transistores bipolares, tira a precisão de sensores de temperatura e referências de bandgap, e pode ser usada em sensores ([link](https://link.springer.com/book/10.1007/b101922))
+- `2007-pedrycz-fuzzy-systems-engineering.pdf` (sem PDF)
+  - Fernando Gomide (com Witold Pedrycz) — Fuzzy Systems Engineering (Wiley-IEEE): fundamentos, metodologias de projeto e algoritmos de sistemas fuzzy, com foco em computação centrada no humano ([link](https://www.fee.unicamp.br/livros/fuzzy-systems-engineering/))
+- `2011-romano-unsupervised-signal-processing.pdf` (sem PDF)
+  - Romis Attux (com João Romano, Charles Cavalcante e Ricardo Suyama) — Unsupervised Signal Processing (CRC Press): equalização cega de canais e separação cega de fontes, incluindo métodos de aprendizado de máquina e bioinspirados ([link](https://www.fee.unicamp.br/livros/unsupervised-signal-processing-channel-equalization-and-source-separation/))
+- `2012-barreto-circuitos-corrente-alternada.pdf` (sem PDF)
+  - Gilmar Barreto e Carlos Alberto de Castro Jr. (com Carlos Murari e Fujio Sato) — Circuitos de Corrente Alternada: fundamentos e prática (Oficina de Textos): fasores, circuitos trifásicos, transformadores, motores e instalações, com exercícios ([link](https://www.fee.unicamp.br/livros/circuitos-de-corrente-alternada-fundamentos-e-pratica/))
+- `2012-lebensztayn-exercicios-probabilidade.pdf` (sem PDF)
+  - Élcio Lebensztayn — Exercícios de Probabilidade (2ª ed.): coletânea de exercícios de probabilidade, 182 páginas
+- `2012-masiero-individualized-binaural-technology.pdf` (sem PDF)
+  - Bruno Masiero — Individualized Binaural Technology (Logos Verlag): tese de doutorado publicada em livro, sobre som 3D ajustado a cada ouvinte — medição rápida de HRTF, equalização de fones e cancelamento de crosstalk ([link](https://www.logos-verlag.de/cgi-bin/buch?isbn=3274))
+- `2013-vedovato-direito-ingresso-estrangeiro.pdf` (sem PDF)
+  - Luís Renato Vedovato — O Direito de Ingresso do Estrangeiro (Atlas): defende que a decisão do Estado de aceitar ou recusar um migrante não é livre, pois é limitada pelos direitos humanos
+- `2014-sato-curto-circuito-protecao.pdf` (sem PDF)
+  - Walmir Freitas (com Fujio Sato) — Análise de Curto-Circuito e Princípios de Proteção em Sistemas de Energia Elétrica (LTC): nasceu de notas de aula e da experiência dos autores em concessionárias ([link](https://www.fee.unicamp.br/livros/analise-de-curto-circuito-e-principios-de-protecao-em-sistemas-de-energia-eletrica/))
+- `2016-panhan-construindo-cidades-inteligentes.pdf` (sem PDF)
+  - Leonardo de Souza Mendes (com André Panhan e Gean Breda) — Construindo Cidades Inteligentes (Appris): da cidade tradicional à inteligente, com os casos de Pedreira e Barcelona ([link](https://www.fee.unicamp.br/livros/construindo-cidades-inteligentes/))
+- `2017-buainain-riscos-agropecuaria.pdf` (sem PDF)
+  - Antônio Márcio Buainain e Rodrigo Lanna da Silveira — Manual de Avaliação de Riscos na Agropecuária (Escola Nacional de Seguros): guia metodológico para identificar e medir riscos na produção agropecuária ([link](https://www.researchgate.net/publication/320826805_Manual_de_avaliacao_de_riscos_na_agropecuaria_-_um_guia_metodologico))
+- `2017-vedovato-deve-haver.pdf` (sem PDF)
+  - Luís Renato Vedovato — Deve Haver: romance sobre um grupo que tenta ser, em sociedade, o que é por dentro, num mundo em que surgem oráculos ([link](https://www.amazon.com/Deve-Haver-Portuguese-Renato-Vedovato/dp/1521579792))
+- `2018-bim-maquinas-eletricas-acionamento.pdf` (sem PDF)
+  - Edson Bim — Máquinas Elétricas e Acionamento (4ª ed.): conversão de energia, máquinas CC, de indução e síncronas em regime permanente, e controle vetorial das máquinas de indução ([link](https://www.fee.unicamp.br/livros/maquinas-eletricas-e-acionamento/))
+- `2019-buainain-propriedade-intelectual-desenvolvimento.pdf` (sem PDF)
+  - Antônio Márcio Buainain (com Roney Fraga Souza) — Propriedade Intelectual e Desenvolvimento no Brasil: relação entre propriedade intelectual, inovação e desenvolvimento no país ([link](https://www.eco.unicamp.br/images/publicacoes/Livros/docentes/antonio-buainain/Propriedade-Intelectual-e-Desenvolvimento-no-Brasil.pdf))
+- `2019-geromel-analise-linear-sistemas-dinamicos.pdf` (sem PDF)
+  - José Cláudio Geromel (com Alvaro Palhares) — Análise Linear de Sistemas Dinâmicos (Blucher, 3ª ed.): modelagem de sistemas contínuos e discretos com transformadas de Laplace e Z, exercícios resolvidos e ensaios de laboratório ([link](https://www.fee.unicamp.br/livros/analise-linear-de-sistemas-dinamicos-teoria-ensaios-praticos-e-exercicios/))
+- `2019-geromel-controle-linear-sistemas-dinamicos.pdf` (sem PDF)
+  - José Cláudio Geromel (com Rubens Korogui) — Controle Linear de Sistemas Dinâmicos (Blucher, 2ª ed.): síntese de sistemas de controle, com cerca de 70 exemplos resolvidos; continuação do Análise Linear ([link](https://www.fee.unicamp.br/livros/controle-linear-de-sistemas-dinamicos/))
+- `2020-vedovato-van-gogh-esquecido.pdf` (sem PDF)
+  - Luís Renato Vedovato — O Van Gogh Esquecido: romance (e-book) sobre a busca de uma obra perdida de Van Gogh, do Brasil à França ([link](https://www.minhasaojose.com.br/luis-renato-vedovato-ele-deixou-sao-jose-ha-30-anos-e-se-tornou-advogado-e-professor))
+- `2023-geromel-differential-linear-matrix-inequalities.pdf` (sem PDF)
+  - José Cláudio Geromel — Differential Linear Matrix Inequalities (Springer): filtragem e controle de sistemas com dados amostrados usando desigualdades matriciais lineares diferenciais (DLMIs) ([link](https://doi.org/10.1007/978-3-031-29754-0))
+- `2024-deckmann-qualidade-energia-eletrica.pdf` (sem PDF)
+  - José Antenor Pomilio (com Sigmar Deckmann) — Qualidade da Energia Elétrica (Blucher): causas e efeitos dos distúrbios na rede, por que as normas existem e como medir tudo por processamento digital ([link](https://www.fee.unicamp.br/livros/qualidade-da-energia-eletrica-conceituacao-e-processamento-digital/))
+- `2026-rojas-power-electronics-solar-wind.pdf` (sem PDF)
+  - Edson Bim (com Felix Rojas Lobos e Javier Pereda Torres) — Power Electronics for Solar and Wind Energy Conversion Systems (Elsevier): conversores e controle para geração eólica e solar, com exercícios resolvidos e simulações ([link](https://shop.elsevier.com/books/power-electronics-for-solar-and-wind-energy-conversion-systems/lobos/978-0-12-816870-7))
+
 ## Ficção Científica
 
 - `1965-herbert-dune.pdf` (sem PDF)
